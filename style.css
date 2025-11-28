@@ -1,0 +1,137 @@
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+:root {
+    --Green-500: hsl(158, 36%, 37%);
+    --Green-700: hsl(158, 42%, 18%);
+    --Black: hsl(212, 21%, 14%);
+    --Grey: hsl(228, 12%, 48%);
+    --Cream: hsl(30, 38%, 92%);
+    --White: hsl(0, 0%, 100%);
+    font-family: "Montserrat", sans-serif;
+    /* font-family: "Fraunces", serif; */
+    background-color: var(--Cream);
+    color: var(--Grey);
+
+}
+
+body {
+    max-height: 100vh;
+
+
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    height: 600px;
+    background-color: var(--White);
+    width: 90%;
+    border-radius: 15px;
+    margin: 10% auto;
+
+}
+
+.card .card-img {
+    border-radius: 15px;
+}
+
+.card .card-img img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 15px 15px 0 0;
+}
+
+.card .card-details {
+    flex-direction: column;
+    display: flex;
+    padding: 8%;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.card .card-details .card-tag {
+    /* font-family: "Fraunces", serif; */
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: 10px;
+    color: var(--Grey);
+}
+
+.card .card-details .card-title {
+    font-family: "Fraunces", serif;
+    color: var(--Black);
+}
+
+.card .card-details p {
+    font-size: 12px;
+    color: var(--Grey);
+}
+
+.card .card-details .card-price {
+    display: flex;
+    /* background-color: red; */
+    /* justify-content: space-around; */
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.card .card-details .card-price span:first-child {
+    font-family: "Fraunces", serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--Green-500)
+}
+
+.card .card-details .card-price .discount {
+    text-decoration: line-through;
+
+}
+
+.card .card-details button {
+    background-color: var(--Green-500);
+    padding: 4%;
+    border: none;
+    border-radius: 5px;
+    color: var(--White);
+    font-weight: 600;
+}
+
+.card .card-details button:hover {
+    background-color: var(--Green-700);
+}
+
+.card .card-details button i {
+    padding: 0 3%;
+}
+
+@media (min-width:375px) {
+    .card {
+        display: flex;
+        flex-direction: row;
+         height: 400px;
+          max-width: 700px;
+    }
+    .card .card-img
+    {
+        width: 50%;
+
+    }
+    .card .card-img img
+    {
+    border-radius: 15px 0 0 15px;
+    }
+    .card .card-details
+    {
+       
+        width: 50%;
+    }
+}
